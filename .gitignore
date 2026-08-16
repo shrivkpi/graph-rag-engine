@@ -1,0 +1,13 @@
+# Environments & Packages
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Environment variables & secrets
+.env
+
+# IDE configurations
+.vscode/
+.idea/
