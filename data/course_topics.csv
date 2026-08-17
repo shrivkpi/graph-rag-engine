@@ -1,0 +1,66 @@
+course_code,topic
+AE308,Control Systems
+AE308,Stability
+AE308,Feedback
+AE305,Flight Dynamics
+AE305,Aircraft Dynamics
+AE410,Navigation
+AE410,Guidance
+AE641,Navigation
+AE641,Guidance
+AE662,Optimal Control
+AE662,Optimization
+AE690,Control Design
+AE690,Feedback Control
+AE695,State Space
+AE695,LQR
+AE695,Observers
+AE700,UAVs
+AE700,Guidance
+AE700,Control
+AE717,Flight Dynamics
+AE717,Stability
+AE775,System Modeling
+AE775,Dynamics
+AE775,Control
+SC602,Nonlinear Control
+SC602,Dynamical Systems
+SC607,Optimization
+SC607,Mathematical Programming
+SC625,Systems Theory
+SC625,Linear Systems
+SC639,Mathematics
+SC639,Control Theory
+SC645,Intelligent Control
+SC645,Feedback
+SC646,Optimal Control
+SC646,Optimization
+SC655,Stochastic Processes
+SC655,Learning
+SC655,Control
+CS215,Data Analysis
+CS215,Statistics
+CS601,Algorithms
+CS601,Complexity
+IE101,Operations Research
+IE101,Optimization
+IE203,Algorithms
+IE203,Data Structures
+IE209,Linear Programming
+IE209,Network Flows
+IE624,Generative AI
+IE624,Agents
+MA403,Real Analysis
+MA403,Mathematical Foundations
+MA408,Measure Theory
+MA408,Analysis
+EE204,Analog Electronics
+EE204,Circuits
+AE619,Nonlinear Systems
+AE619,Dynamical Systems
+AE626,Spacecraft
+AE626,Attitude Control
+AE666,Adaptive Control
+AE666,Learning
+AE679,Guidance
+AE679,Control

@@ -1,0 +1,18 @@
+course_code,prerequisite_code,relationship_note
+AE690,AE695,AE695 is listed as a prerequisite in the Aerospace Engineering specialization elective list
+AE690,AE775,AE775 is listed as a prerequisite in the Aerospace Engineering specialization elective list
+AE699,AE775,AE699 course contents list AE775 as prerequisite
+AE700,AE695,Curated project relationship: state-space/control foundation
+AE700,AE641,Curated project relationship: guidance and navigation foundation
+AE662,SC607,Curated project relationship: optimization foundation
+SC646,SC607,Curated project relationship: optimization foundation
+SC602,SC625,Curated project relationship: systems-theory foundation
+SC645,SC625,Curated project relationship: systems-theory foundation
+AE626,AE717,Curated project relationship: flight/vehicle dynamics foundation
+AE679,AE641,Curated project relationship: guidance foundation
+AE679,AE695,Curated project relationship: control foundation
+AE666,AE695,Curated project relationship: state-space/control foundation
+AE619,AE775,Curated project relationship: system dynamics foundation
+CS601,IE203,Curated project relationship: algorithms foundation
+IE209,IE101,Curated project relationship: operations-research foundation
+MA408,MA403,Curated project relationship: analysis foundation

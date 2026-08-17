@@ -1,0 +1,31 @@
+course_code,course_name,department,level,description,topics
+AE308,Control Theory,Aerospace Engineering,UG,"Control systems, feedback, stability, and classical control methods",Control Systems; Stability; Feedback
+AE305,Flight Mechanics II,Aerospace Engineering,UG,Advanced flight mechanics and aircraft dynamics,Flight Dynamics; Aircraft Dynamics
+AE410,Navigation and Guidance,Aerospace Engineering,UG,Navigation and guidance concepts for aerospace vehicles,Navigation; Guidance
+AE641,Introduction to Navigation and Guidance,Aerospace Engineering,PG,Introduction to navigation and guidance for aerospace vehicles,Navigation; Guidance
+AE662,Applied Optimal Control,Aerospace Engineering,PG,Applications of optimal control to engineering and aerospace systems,Optimal Control; Optimization
+AE690,Control System Design Techniques,Aerospace Engineering,PG,Advanced techniques for designing feedback control systems,Control Design; Feedback Control
+AE695,State-Space Methods for Flight Vehicles,Aerospace Engineering,PG,"State-space modeling, pole placement, LQR, observability, and observers",State Space; LQR; Observers
+AE700,Guidance and Control of Unmanned Autonomous Vehicles,Aerospace Engineering,PG,Guidance and control methods for unmanned autonomous vehicles,UAVs; Guidance; Control
+AE717,Aircraft Flight Dynamics,Aerospace Engineering,PG,Aircraft flight dynamics and stability,Flight Dynamics; Stability
+AE775,"System Modelling, Dynamics and Control",Aerospace Engineering,PG,"System modeling, dynamics, feedback control, and stability",System Modeling; Dynamics; Control
+SC602,Control of Nonlinear Dynamical Systems,Systems and Control,PG,Analysis and control of nonlinear dynamical systems,Nonlinear Control; Dynamical Systems
+SC607,Optimisation,Systems and Control,PG,Optimization methods and their applications in systems and control,Optimization; Mathematical Programming
+SC625,Systems Theory,Systems and Control,PG,Mathematical foundations of systems theory,Systems Theory; Linear Systems
+SC639,Mathematical Structures for Control,Systems and Control,PG,Mathematical structures relevant to systems and control,Mathematics; Control Theory
+SC645,Intelligent and Feedback Control,Systems and Control,PG,Intelligent methods and feedback control techniques,Intelligent Control; Feedback
+SC646,Optimal Control,Systems and Control,PG,Optimal control and optimization-based control methods,Optimal Control; Optimization
+SC655,Random Processes in Learning and Control,Systems and Control,PG,Random processes and their applications in learning and control,Stochastic Processes; Learning; Control
+CS215,Data Analysis and Interpretation,Computer Science and Engineering,UG,Data analysis and interpretation techniques,Data Analysis; Statistics
+CS601,Algorithms and Complexity,Computer Science and Engineering,PG,"Algorithms, complexity, and computational problem solving",Algorithms; Complexity
+IE101,Introduction to Industrial Engineering and Operations Research,Industrial Engineering and Operations Research,UG,Introduction to industrial engineering and operations research,Operations Research; Optimization
+IE203,Data Structures and Algorithms,Industrial Engineering and Operations Research,UG,Data structures and algorithmic problem solving,Algorithms; Data Structures
+IE209,Linear Optimization and Network Flows,Industrial Engineering and Operations Research,UG,Linear optimization and network flow models,Linear Programming; Network Flows
+IE624,Generative and Agentic AI,Industrial Engineering and Operations Research,PG,Generative AI and agentic AI systems,Generative AI; Agents
+MA403,Real Analysis,Mathematics,UG,Real analysis and foundational mathematical concepts,Real Analysis; Mathematical Foundations
+MA408,Measure Theory,Mathematics,UG,Measure-theoretic foundations of modern analysis,Measure Theory; Analysis
+EE204,Analog Circuits,Electrical Engineering,UG,Fundamentals of analog electronic circuits,Analog Electronics; Circuits
+AE619,Nonlinear Systems Analysis,Aerospace Engineering,PG,Analysis of nonlinear systems,Nonlinear Systems; Dynamical Systems
+AE626,Spacecraft Attitude Dynamics and Control,Aerospace Engineering,PG,Spacecraft attitude dynamics and control,Spacecraft; Attitude Control
+AE666,Adaptive and Learning Control Systems,Aerospace Engineering,PG,Adaptive and learning-based control methods,Adaptive Control; Learning
+AE679,Advanced Guidance and Control,Aerospace Engineering,PG,Advanced guidance and control methods for aerospace systems,Guidance; Control
