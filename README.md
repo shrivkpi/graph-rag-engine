@@ -515,3 +515,5 @@ This project was built to explore the fundamentals of:
 The dataset is a small project-oriented representation of IIT Bombay courses and is **not intended to serve as an official course catalogue or prerequisite database**. Some relationships are curated specifically for demonstrating graph retrieval.
 
 For official academic information, refer to IIT Bombay's relevant academic and departmental resources.
+
+The README file for this project has been generated using ChatGPT
